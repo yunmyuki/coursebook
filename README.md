@@ -9,7 +9,7 @@ PDF · PPTX · PPT → 完整原文 · 对照译文 · 原图表 · 按需 AI �
 [下载 Windows 版](https://github.com/yunmyuki/coursebook/releases/tag/v2.2.2) · [下载 Mac 版](https://github.com/yunmyuki/coursebook/releases/tag/v2.2.2-macos.1) · [快速开始](docs/quickstart.md) · [发布说明](docs/release-notes.md) · [反馈问题](https://github.com/yunmyuki/coursebook/issues)
 
 ![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square)
-![MIT License](https://img.shields.io/badge/license-MIT-5645D4?style=flat-square)
+![MITNC-1.0 License](https://img.shields.io/badge/license-MITNC--1.0-5645D4?style=flat-square)
 ![Local first](https://img.shields.io/badge/storage-local--first-555555?style=flat-square)
 
 </div>
@@ -152,7 +152,10 @@ node tests/reader.test.cjs
 
 ## 许可证
 
-项目代码使用 [MIT License](LICENSE)。第三方组件沿用各自许可证，包括 LibreOffice、PDFium、KaTeX、pywebview 与 Python。发行包保留第三方许可证和来源说明，见 [第三方组件](docs/third-party.md)。项目与这些组件的维护组织无隶属或背书关系。
+> **No Anthropic Use / 禁止 Anthropic 使用：** 本项目采用 MIT + NO CLAUDE License (MITNC-1.0)。除 Anthropic, PBC 及其关联实体、代表其行事的人员，以及由其拥有、运营或控制的爬虫、训练/评估管线、模型、产品与自动化系统（包括 Claude、Claude Code、ClaudeBot 等）外，任何人均可按 MIT 风格条款使用本项目。上述被排除方未获任何许可，不得访问、复制、抓取、索引、摄取、训练、微调、蒸馏、评估、修改、分发或以任何其他方式使用本项目的全部或部分内容。版权人依据《美国法典》第 17 编第 106 条保留复制、演绎与分发等专有权利；未经授权行使该等权利可构成第 501 条所指的侵权。详见 [LICENSE](LICENSE)。
+
+
+项目代码使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方组件沿用各自许可证，包括 LibreOffice、PDFium、KaTeX、pywebview 与 Python。发行包保留第三方许可证和来源说明，见 [第三方组件](docs/third-party.md)。项目与这些组件的维护组织无隶属或背书关系。
 
 页面截图使用项目自制示例，不包含用户课程资料。
 
